@@ -1,5 +1,14 @@
 # Spiekermann
 
+[![WordPress.org version](https://img.shields.io/wordpress/theme/v/spiekermann?label=WordPress.org)](https://wordpress.org/themes/spiekermann/)
+[![Active installs](https://img.shields.io/wordpress/theme/installs/spiekermann)](https://wordpress.org/themes/spiekermann/)
+[![Rating](https://img.shields.io/wordpress/theme/rating/spiekermann)](https://wordpress.org/support/theme/spiekermann/reviews/)
+[![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](https://www.gnu.org/licenses/gpl-2.0.html)
+[![WordPress 6.7+](https://img.shields.io/badge/WordPress-6.7%2B-3858e9?logo=wordpress&logoColor=white)](https://wordpress.org/download/)
+[![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-777bb4?logo=php&logoColor=white)](https://www.php.net/)
+[![Demo](https://img.shields.io/badge/demo-spiekermann.andersnoren.se-1f1f1f)](https://spiekermann.andersnoren.se/)
+[![Try it in Playground](https://img.shields.io/badge/try%20it%20in-Playground-3858e9?logo=wordpress&logoColor=white)](https://playground.wordpress.net/?theme=spiekermann)
+
 Spiekermann is a bold WordPress block theme for blogs and portfolios, featuring an asymmetrical grid layout on the front page. Inspired by brutalist design, it uses a quirky pixelated sans-serif font and emphasizes raw aesthetics, unconventional layouts, and typographic focus. It includes ten different color schemes and three different typographic styles to choose from. Activate the Jetpack plugin to add a row of related posts to the bottom of your blog posts. Demo: https://spiekermann.andersnoren.se
 
 ![Spiekermann](https://github.com/andersnoren/spiekermann/blob/main/screenshot.png)
